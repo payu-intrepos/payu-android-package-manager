@@ -1,0 +1,281 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.wibmo",
+    "module": "TRIDENTITY-HEADLESS",
+    "version": "2.4.6.1-alpha",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "TRIDENTITY-HEADLESS-2.4.6.1-alpha.aar",
+          "url": "TRIDENTITY-HEADLESS-2.4.6.1-alpha.aar",
+          "size": 455178,
+          "sha512": "797a1540894b1ca77d1efe5c380a7fbf761e5487deabc05de912e7a23f978b5f9a4e67f0d943cb5507c1cd6b5bf54daf55fb4ffc6eaa2870f276abcbdc68b8f5",
+          "sha256": "8211bb97ce327e2bd342adebc93845699c444be2659222fa0f8b559e99563f4a",
+          "sha1": "cb5d0e2498214aadda739510780daa8532464d74",
+          "md5": "c3edd9d04ea3d6cdc7ee7920e5c40c1b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "1.6.20"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.5.3"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.6.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.6.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "2.6.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.10.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.scottyab",
+          "module": "rootbeer-lib",
+          "version": {
+            "requires": "0.1.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "androidx.biometric",
+          "module": "biometric",
+          "version": {
+            "requires": "1.1.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.6.4"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.6.4"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "2.9.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "2.9.0"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "org.bouncycastle",
+          "module": "bcprov-jdk15to18",
+          "version": {
+            "requires": "1.79"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "nimbus-jose-jwt",
+          "version": {
+            "requires": "7.4"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.6.21"
+          },
+          "excludes": [
+            {
+              "group": "androidx.emoji2",
+              "module": "emoji2"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "TRIDENTITY-HEADLESS-2.4.6.1-alpha.aar",
+          "url": "TRIDENTITY-HEADLESS-2.4.6.1-alpha.aar",
+          "size": 455178,
+          "sha512": "797a1540894b1ca77d1efe5c380a7fbf761e5487deabc05de912e7a23f978b5f9a4e67f0d943cb5507c1cd6b5bf54daf55fb4ffc6eaa2870f276abcbdc68b8f5",
+          "sha256": "8211bb97ce327e2bd342adebc93845699c444be2659222fa0f8b559e99563f4a",
+          "sha1": "cb5d0e2498214aadda739510780daa8532464d74",
+          "md5": "c3edd9d04ea3d6cdc7ee7920e5c40c1b"
+        }
+      ]
+    }
+  ]
+}
