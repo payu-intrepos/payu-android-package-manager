@@ -3,12 +3,13 @@
   <groupId>com.wibmo</groupId>
   <artifactId>TRIDENTITY-HEADLESS</artifactId>
   <versioning>
-    <latest>2.4.6.2-alpha</latest>
-    <release>2.4.6.2-alpha</release>
+    <latest>2.4.6.3-alpha</latest>
+    <release>2.4.6.3-alpha</release>
     <versions>
       <version>2.4.6.1-alpha</version>
       <version>2.4.6.2-alpha</version>
+      <version>2.4.6.3-alpha</version>
     </versions>
-    <lastUpdated>20261127110448</lastUpdated>
+    <lastUpdated>20261127112359</lastUpdated>
   </versioning>
 </metadata>
