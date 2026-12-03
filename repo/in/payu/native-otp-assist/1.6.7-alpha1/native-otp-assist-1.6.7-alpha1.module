@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "native-otp-assist",
+    "version": "1.6.7-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "native-otp-assist-1.6.7-alpha1.aar",
+          "url": "native-otp-assist-1.6.7-alpha1.aar",
+          "size": 175219,
+          "sha512": "0e0f198f35970f431439da785b2907e9db5024a6e578a3b08f9103a4da7d7fb6e7138fcf83b2b135df2d6219e8e311d0f955b5fac1709c0c89304a3d48a5779e",
+          "sha256": "80ca3c718bc83379d177206023afb2c869250fa4236a88c59214fadde45fdff3",
+          "sha1": "1da2fc3769aa22255342c0d58d14f10dc286b630",
+          "md5": "0f5a4cd354251723482e1d20ec24d40d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.6.20"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.9.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "1.1.15"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "native-otp-reader",
+          "version": {
+            "requires": "1.4.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "native-otp-assist-1.6.7-alpha1.aar",
+          "url": "native-otp-assist-1.6.7-alpha1.aar",
+          "size": 175219,
+          "sha512": "0e0f198f35970f431439da785b2907e9db5024a6e578a3b08f9103a4da7d7fb6e7138fcf83b2b135df2d6219e8e311d0f955b5fac1709c0c89304a3d48a5779e",
+          "sha256": "80ca3c718bc83379d177206023afb2c869250fa4236a88c59214fadde45fdff3",
+          "sha1": "1da2fc3769aa22255342c0d58d14f10dc286b630",
+          "md5": "0f5a4cd354251723482e1d20ec24d40d"
+        }
+      ]
+    }
+  ]
+}
