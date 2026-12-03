@@ -1,0 +1,81 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-asset-library-android",
+    "version": "1.8.2-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "payu-asset-library-android-1.8.2-alpha1.aar",
+          "url": "payu-asset-library-android-1.8.2-alpha1.aar",
+          "size": 514136,
+          "sha512": "cf14406c554f5d16f0242c5066fb5768830535bb0cf7b4a3ecc560e810e8c6abf88d9be2a1d869220a058db27af3075c30c37932369ac4de529e3b7045ba1ae8",
+          "sha256": "d8ea0b354b3e224acce08c92a3dca22cf6ba1917eae6c53be5ca4dc62b2aa7b8",
+          "sha1": "7c62466400d420e5c771872b88677d6d470e7847",
+          "md5": "8c06fa23cca61644e2d467994a8d22fb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.6.20"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-asset-library-android-1.8.2-alpha1.aar",
+          "url": "payu-asset-library-android-1.8.2-alpha1.aar",
+          "size": 514136,
+          "sha512": "cf14406c554f5d16f0242c5066fb5768830535bb0cf7b4a3ecc560e810e8c6abf88d9be2a1d869220a058db27af3075c30c37932369ac4de529e3b7045ba1ae8",
+          "sha256": "d8ea0b354b3e224acce08c92a3dca22cf6ba1917eae6c53be5ca4dc62b2aa7b8",
+          "sha1": "7c62466400d420e5c771872b88677d6d470e7847",
+          "md5": "8c06fa23cca61644e2d467994a8d22fb"
+        }
+      ]
+    }
+  ]
+}
