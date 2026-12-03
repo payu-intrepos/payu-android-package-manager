@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "threeds-base-sdk",
+    "version": "3.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "threeds-base-sdk-3.1.2.aar",
+          "url": "threeds-base-sdk-3.1.2.aar",
+          "size": 67122,
+          "sha512": "3f0c1a6292e5adfbec285396de040c3f3dde670bfb8453f7480c8233bf907c6c7708ef80110a44e0320737f656c9bef7c35760a98360b5ee4f5441fe1dddc836",
+          "sha256": "2ca82e6b7b316a1063f9bb01b3fadc16e452ab167b176e538e088c099abe3af3",
+          "sha1": "0e90b4f4bd69f82561ba966a359b467619f05d78",
+          "md5": "4269fedb66eae98592b5cc04edcf2038"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "threeds-base-sdk-3.1.2.aar",
+          "url": "threeds-base-sdk-3.1.2.aar",
+          "size": 67122,
+          "sha512": "3f0c1a6292e5adfbec285396de040c3f3dde670bfb8453f7480c8233bf907c6c7708ef80110a44e0320737f656c9bef7c35760a98360b5ee4f5441fe1dddc836",
+          "sha256": "2ca82e6b7b316a1063f9bb01b3fadc16e452ab167b176e538e088c099abe3af3",
+          "sha1": "0e90b4f4bd69f82561ba966a359b467619f05d78",
+          "md5": "4269fedb66eae98592b5cc04edcf2038"
+        }
+      ]
+    }
+  ]
+}
