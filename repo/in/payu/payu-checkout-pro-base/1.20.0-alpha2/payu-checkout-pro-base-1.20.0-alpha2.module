@@ -1,0 +1,88 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-checkout-pro-base",
+    "version": "1.20.0-alpha2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "payu-checkout-pro-base-1.20.0-alpha2.aar",
+          "url": "payu-checkout-pro-base-1.20.0-alpha2.aar",
+          "size": 226165,
+          "sha512": "e22f8e3f7259bca898941f52354e14c7cfe3d6ace10d9eb810ac1b99e06fb65e75380e63fee0ca7ec8b13af9a055221993c2cd7cf8dc0e4467c3f5809459d1d1",
+          "sha256": "fcd09e135a4089c9ff8048a705bf83ccf7c214f42f1ef8b5946c9ac3c958add9",
+          "sha1": "9b6ef34869bc49658be4e579c61809b65ce51cc5",
+          "md5": "98aaa8ccc15548988340632c85f24a66"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "1.6.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.6.20"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-checkout-pro-base-1.20.0-alpha2.aar",
+          "url": "payu-checkout-pro-base-1.20.0-alpha2.aar",
+          "size": 226165,
+          "sha512": "e22f8e3f7259bca898941f52354e14c7cfe3d6ace10d9eb810ac1b99e06fb65e75380e63fee0ca7ec8b13af9a055221993c2cd7cf8dc0e4467c3f5809459d1d1",
+          "sha256": "fcd09e135a4089c9ff8048a705bf83ccf7c214f42f1ef8b5946c9ac3c958add9",
+          "sha1": "9b6ef34869bc49658be4e579c61809b65ce51cc5",
+          "md5": "98aaa8ccc15548988340632c85f24a66"
+        }
+      ]
+    }
+  ]
+}
