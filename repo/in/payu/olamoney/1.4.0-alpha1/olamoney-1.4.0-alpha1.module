@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "olamoney",
+    "version": "1.4.0-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "olamoney-1.4.0-alpha1.aar",
+          "url": "olamoney-1.4.0-alpha1.aar",
+          "size": 21413,
+          "sha512": "f9f5477a1ce37d0f9c58a271bc0e19acc0a7966207171e31c15dfbf143fbf89a32b9bd5ef12afc92cc52a6b1e6ed26fa8ee778f80df151aea32f1ec06193648f",
+          "sha256": "dd6efd6294401ed7393c2184e161ca52c1f1c9a24a0457308d6d268e0694abec",
+          "sha1": "91eccf8ed902c570899562937fdf27448f575d7d",
+          "md5": "c9c1e7a9a5839856b21172674cf9cf63"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-core-networking",
+          "version": {
+            "requires": "1.4.11-alpha1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "olamoney-1.4.0-alpha1.aar",
+          "url": "olamoney-1.4.0-alpha1.aar",
+          "size": 21413,
+          "sha512": "f9f5477a1ce37d0f9c58a271bc0e19acc0a7966207171e31c15dfbf143fbf89a32b9bd5ef12afc92cc52a6b1e6ed26fa8ee778f80df151aea32f1ec06193648f",
+          "sha256": "dd6efd6294401ed7393c2184e161ca52c1f1c9a24a0457308d6d268e0694abec",
+          "sha1": "91eccf8ed902c570899562937fdf27448f575d7d",
+          "md5": "c9c1e7a9a5839856b21172674cf9cf63"
+        }
+      ]
+    }
+  ]
+}
