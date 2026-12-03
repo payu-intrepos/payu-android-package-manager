@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "native-otp-reader",
+    "version": "1.4.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "native-otp-reader-1.4.3.aar",
+          "url": "native-otp-reader-1.4.3.aar",
+          "size": 30064,
+          "sha512": "935f2e4744e0491c4957cee02335dba3ea8e369b88a1c2bec10c3dc91714db7910c0cecdedfa4164be87026f19b55c7d269789958775e0c591084dc95a4ee8a6",
+          "sha256": "83470582f52f331ddb658468b8072d01cc40463e84dcde9ae4eed7f28c59dd31",
+          "sha1": "c1b27462edfa578cff9460e5beebc6a3682fff94",
+          "md5": "029832d7ef13f0a29fb71e774447110e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.6.20"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-auth-api-phone",
+          "version": {
+            "requires": "18.0.1"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-common-java8",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "native-otp-reader-1.4.3.aar",
+          "url": "native-otp-reader-1.4.3.aar",
+          "size": 30064,
+          "sha512": "935f2e4744e0491c4957cee02335dba3ea8e369b88a1c2bec10c3dc91714db7910c0cecdedfa4164be87026f19b55c7d269789958775e0c591084dc95a4ee8a6",
+          "sha256": "83470582f52f331ddb658468b8072d01cc40463e84dcde9ae4eed7f28c59dd31",
+          "sha1": "c1b27462edfa578cff9460e5beebc6a3682fff94",
+          "md5": "029832d7ef13f0a29fb71e774447110e"
+        }
+      ]
+    }
+  ]
+}
