@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-gpay",
+    "version": "4.0.4-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "7.6.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "payu-gpay-4.0.4-alpha1.aar",
+          "url": "payu-gpay-4.0.4-alpha1.aar",
+          "size": 61646,
+          "sha512": "c0871fd923f31a27a10528db3053d2f3f56565c9956f233157d562b1191fb756a489a6e0455f72fb27c9c0872538069a08c78e1f57ebfc56cba377b74ce809e3",
+          "sha256": "690e7fdff4c264f429c95b452632f50c5275541179138eac4516f5aaf0ea28a1",
+          "sha1": "663ea696aae9b2d12303a2a316d63fce8798e24d",
+          "md5": "e9d4cbeae002c35d479fcdb4384707e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-tasks",
+          "version": {
+            "requires": "17.2.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "1.1.15"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-core-networking",
+          "version": {
+            "requires": "1.4.11-alpha1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-gpay-4.0.4-alpha1.aar",
+          "url": "payu-gpay-4.0.4-alpha1.aar",
+          "size": 61646,
+          "sha512": "c0871fd923f31a27a10528db3053d2f3f56565c9956f233157d562b1191fb756a489a6e0455f72fb27c9c0872538069a08c78e1f57ebfc56cba377b74ce809e3",
+          "sha256": "690e7fdff4c264f429c95b452632f50c5275541179138eac4516f5aaf0ea28a1",
+          "sha1": "663ea696aae9b2d12303a2a316d63fce8798e24d",
+          "md5": "e9d4cbeae002c35d479fcdb4384707e1"
+        }
+      ]
+    }
+  ]
+}
