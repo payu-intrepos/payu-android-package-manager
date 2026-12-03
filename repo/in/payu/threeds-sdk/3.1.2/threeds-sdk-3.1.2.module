@@ -1,0 +1,157 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "threeds-sdk",
+    "version": "3.1.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "threeds-ui-sdk",
+          "version": {
+            "requires": "3.1.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "threeds-sdk-3.1.2.aar",
+          "url": "threeds-sdk-3.1.2.aar",
+          "size": 136670,
+          "sha512": "205af4061d364fd5aaa660ed93b2477b00701c81a87ffc4c460f253acf258e410e4bb34ce4c95e30fe20509452bbc38c2e71b1d3ec44f15114540e85644ef047",
+          "sha256": "fd9f4e4f369cbf0eb859530fba92e7f14052958722b6635e507a38f0cfcf2ed0",
+          "sha1": "2114565587e0dc4f16f8cff6166d829755f42096",
+          "md5": "d33ec51aacef3e91d8b4e0cc794be426"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.9.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          },
+          "excludes": [
+            {
+              "group": "com.squareup.okhttp3",
+              "module": "okhttp"
+            }
+          ]
+        },
+        {
+          "group": "in.payu",
+          "module": "threeds-helper-sdk",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "tridentity-sdk",
+          "version": {
+            "requires": "2.1.2"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "threeds-ui-sdk",
+          "version": {
+            "requires": "3.1.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "threeds-sdk-3.1.2.aar",
+          "url": "threeds-sdk-3.1.2.aar",
+          "size": 136670,
+          "sha512": "205af4061d364fd5aaa660ed93b2477b00701c81a87ffc4c460f253acf258e410e4bb34ce4c95e30fe20509452bbc38c2e71b1d3ec44f15114540e85644ef047",
+          "sha256": "fd9f4e4f369cbf0eb859530fba92e7f14052958722b6635e507a38f0cfcf2ed0",
+          "sha1": "2114565587e0dc4f16f8cff6166d829755f42096",
+          "md5": "d33ec51aacef3e91d8b4e0cc794be426"
+        }
+      ]
+    }
+  ]
+}
