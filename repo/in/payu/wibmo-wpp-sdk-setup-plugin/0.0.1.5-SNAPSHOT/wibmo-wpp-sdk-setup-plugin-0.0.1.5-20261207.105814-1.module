@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "wibmo-wpp-sdk-setup-plugin",
+    "version": "0.0.1.5-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "wibmo-wpp-sdk-setup-plugin-0.0.1.5-SNAPSHOT.jar",
+          "url": "wibmo-wpp-sdk-setup-plugin-0.0.1.5-SNAPSHOT.jar",
+          "size": 40648,
+          "sha512": "bda8b71fcffe67e395709b08d4f7fe5cdac103e5cd3d98a83bd8dc77e7746b5ac5e54844b11893e747c01f3f65e4c494a636277a0a02f66b85a71878e7207fca",
+          "sha256": "674d9b6a958afa76680799478a4b24392ea766ecac2a0f2fbad1d5e46ad7073e",
+          "sha1": "946e426b0052bc8b07549740b0c692035a263d55",
+          "md5": "37e84ed2549282d790cfa25619df2458"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools.build",
+          "module": "gradle",
+          "version": {
+            "requires": "8.1.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wibmo-wpp-sdk-setup-plugin-0.0.1.5-SNAPSHOT.jar",
+          "url": "wibmo-wpp-sdk-setup-plugin-0.0.1.5-SNAPSHOT.jar",
+          "size": 40648,
+          "sha512": "bda8b71fcffe67e395709b08d4f7fe5cdac103e5cd3d98a83bd8dc77e7746b5ac5e54844b11893e747c01f3f65e4c494a636277a0a02f66b85a71878e7207fca",
+          "sha256": "674d9b6a958afa76680799478a4b24392ea766ecac2a0f2fbad1d5e46ad7073e",
+          "sha1": "946e426b0052bc8b07549740b0c692035a263d55",
+          "md5": "37e84ed2549282d790cfa25619df2458"
+        }
+      ]
+    }
+  ]
+}
