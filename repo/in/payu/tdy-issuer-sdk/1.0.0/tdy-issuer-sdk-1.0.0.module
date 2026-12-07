@@ -49,11 +49,11 @@
         {
           "name": "tdy-issuer-sdk-1.0.0.aar",
           "url": "tdy-issuer-sdk-1.0.0.aar",
-          "size": 2156534,
-          "sha512": "4a3786c6b779bfc86e29a426c761c97ca4207cccea6bbc86d8a4febd6734929f7fcf5b321b2d7ec46550e41c49e0ca13a70ef6baf114461f04cdc8d6299845c3",
-          "sha256": "bcc082ef25b47583091d3ac43d80c8ff88259273c28355bb3472f771f4053175",
-          "sha1": "e332842313e47cc0362208f0f4bd4a81d175d160",
-          "md5": "d7fc15b221a8d8780e2357ddc95a5ade"
+          "size": 2156548,
+          "sha512": "db30d7041ba07bfbe1e0621e26285f1b8b895260e501c6928f7a3ff50efe2f9309b1a58af4f330cba4dd1033d0cda1e04c1350084f13eaed75da42dfeb211f0a",
+          "sha256": "321fab3eef222c20a31525a99132690c69e90236247417a1ff01b7476046f451",
+          "sha1": "24146410d420a8bcb39a156ac096906605ede1c2",
+          "md5": "28c62f42f4a0e646a4923375a5f8ef65"
         }
       ]
     },
@@ -224,11 +224,11 @@
         {
           "name": "tdy-issuer-sdk-1.0.0.aar",
           "url": "tdy-issuer-sdk-1.0.0.aar",
-          "size": 2156534,
-          "sha512": "4a3786c6b779bfc86e29a426c761c97ca4207cccea6bbc86d8a4febd6734929f7fcf5b321b2d7ec46550e41c49e0ca13a70ef6baf114461f04cdc8d6299845c3",
-          "sha256": "bcc082ef25b47583091d3ac43d80c8ff88259273c28355bb3472f771f4053175",
-          "sha1": "e332842313e47cc0362208f0f4bd4a81d175d160",
-          "md5": "d7fc15b221a8d8780e2357ddc95a5ade"
+          "size": 2156548,
+          "sha512": "db30d7041ba07bfbe1e0621e26285f1b8b895260e501c6928f7a3ff50efe2f9309b1a58af4f330cba4dd1033d0cda1e04c1350084f13eaed75da42dfeb211f0a",
+          "sha256": "321fab3eef222c20a31525a99132690c69e90236247417a1ff01b7476046f451",
+          "sha1": "24146410d420a8bcb39a156ac096906605ede1c2",
+          "md5": "28c62f42f4a0e646a4923375a5f8ef65"
         }
       ]
     }
