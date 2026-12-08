@@ -1,0 +1,138 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-upi-bolt-sdk",
+    "version": "2.0.0-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "payu-upi-bolt-common-models-sdk",
+          "version": {
+            "requires": "2.0.0-alpha1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-upi-bolt-sdk-2.0.0-alpha1.aar",
+          "url": "payu-upi-bolt-sdk-2.0.0-alpha1.aar",
+          "size": 253608,
+          "sha512": "6973e5a653c2a3aa347ec994a6fa5fe6bf23fa4411d4dc584cdc70d7fefaf3c30f8982f9bafc7aae67b4585092d1ada7136aaee430e1819f90030d6118eb27fb",
+          "sha256": "dd8ee882e5ec312a740ce38792832b58f23bf3fa244c0275ae210e99d747b808",
+          "sha1": "17a8481d6907ad4167c2b4effa793ba3f424fcdf",
+          "md5": "d28f77899627e3f35f88c363e324e1d0"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "1.8.22"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.5.2"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-upi-bolt-common-models-sdk",
+          "version": {
+            "requires": "2.0.0-alpha1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-upi-bolt-sdk-2.0.0-alpha1.aar",
+          "url": "payu-upi-bolt-sdk-2.0.0-alpha1.aar",
+          "size": 253608,
+          "sha512": "6973e5a653c2a3aa347ec994a6fa5fe6bf23fa4411d4dc584cdc70d7fefaf3c30f8982f9bafc7aae67b4585092d1ada7136aaee430e1819f90030d6118eb27fb",
+          "sha256": "dd8ee882e5ec312a740ce38792832b58f23bf3fa244c0275ae210e99d747b808",
+          "sha1": "17a8481d6907ad4167c2b4effa793ba3f424fcdf",
+          "md5": "d28f77899627e3f35f88c363e324e1d0"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "payu-upi-bolt-sdk-2.0.0-alpha1-sources.jar",
+          "url": "payu-upi-bolt-sdk-2.0.0-alpha1-sources.jar",
+          "size": 128239,
+          "sha512": "44f21e354f7e91c670ab4fb51c65cc5c6ddc2f7da41453f755d41aeb678e76748a2320df08346389a2626306f163b6a4985c8e9985863b6f037c7f823565ac41",
+          "sha256": "dde03e57b8a191fa5949cea61c1b8bad0e778eb53ba70029d4c4ad4d846cf559",
+          "sha1": "8cc8185e67084d20fabc1aa5e1030e5ac1c864f8",
+          "md5": "be17759568b7477a70c522c3e005a986"
+        }
+      ]
+    }
+  ]
+}
