@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>in.payu</groupId>
+  <artifactId>payu-custom-browser</artifactId>
+  <version>7.17.1</version>
+  <packaging>aar</packaging>
+  <name>payu-custom-browser</name>
+  <description>Native bank page support for Android devices.</description>
+  <url>https://github.com/payu-intrepos/Android-Custom-Browser</url>
+  <licenses>
+    <license>
+      <name>The MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>payu</id>
+      <name>PayU payments</name>
+      <url>https://github.com/payu-intrepos/Android-Custom-Browser</url>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/payu-intrepos/Android-Custom-Browser</url>
+  </scm>
+</project>
