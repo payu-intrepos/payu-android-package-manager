@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "wpp-sdk",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "prodReleaseVariantProdReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wpp-sdk-0.0.2.aar",
+          "url": "wpp-sdk-0.0.2.aar",
+          "size": 61779,
+          "sha512": "b7d226f7971adc2477c9e1034a932f73dc65426d79f780a24df503f410ceef2ca077e4867ee9bcad1577c6383467d2be75780fd952925ee3b6674bfa777bf460",
+          "sha256": "b31d411e977ade0b0f1ac66f3a90ba795ed777679ff308cdfdf87c5cbf37d9c5",
+          "sha1": "30b2c7ad2cd3b5d7885facf1ad58355c118d7bc1",
+          "md5": "e5a4fbcc83695719724b9c896fe56651"
+        }
+      ]
+    },
+    {
+      "name": "prodReleaseVariantProdReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.8.6"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-tapandpay",
+          "version": {
+            "requires": "18.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.6.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-ktx",
+          "version": {
+            "requires": "2.7.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "com.meawallet",
+          "module": "mpp-prod",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wpp-sdk-0.0.2.aar",
+          "url": "wpp-sdk-0.0.2.aar",
+          "size": 61779,
+          "sha512": "b7d226f7971adc2477c9e1034a932f73dc65426d79f780a24df503f410ceef2ca077e4867ee9bcad1577c6383467d2be75780fd952925ee3b6674bfa777bf460",
+          "sha256": "b31d411e977ade0b0f1ac66f3a90ba795ed777679ff308cdfdf87c5cbf37d9c5",
+          "sha1": "30b2c7ad2cd3b5d7885facf1ad58355c118d7bc1",
+          "md5": "e5a4fbcc83695719724b9c896fe56651"
+        }
+      ]
+    }
+  ]
+}
