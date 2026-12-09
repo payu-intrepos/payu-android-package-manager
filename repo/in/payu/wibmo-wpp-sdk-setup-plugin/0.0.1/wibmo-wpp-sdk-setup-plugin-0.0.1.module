@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "wibmo-wpp-sdk-setup-plugin",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "wibmo-wpp-sdk-setup-plugin-0.0.1.jar",
+          "url": "wibmo-wpp-sdk-setup-plugin-0.0.1.jar",
+          "size": 40631,
+          "sha512": "3b90727b2edd2e873fe6d0a9fab44b7ab1a4ce02ccdacd66e7b3cedb9dcb67aca52bffa966a1dfce8cefc6ac9b9572d8c36364c1460ab5464bd9f67de60921a9",
+          "sha256": "fe2f7c03eb99b90c0e85606e00b1e38355dd8b808fb89218fb0ff572aad8a3ab",
+          "sha1": "3352e36c02e77101f95184524a13ed7b8af74294",
+          "md5": "4195ec0495eaf042b6ab2c31d9af50c4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.android.tools.build",
+          "module": "gradle",
+          "version": {
+            "requires": "8.1.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "wibmo-wpp-sdk-setup-plugin-0.0.1.jar",
+          "url": "wibmo-wpp-sdk-setup-plugin-0.0.1.jar",
+          "size": 40631,
+          "sha512": "3b90727b2edd2e873fe6d0a9fab44b7ab1a4ce02ccdacd66e7b3cedb9dcb67aca52bffa966a1dfce8cefc6ac9b9572d8c36364c1460ab5464bd9f67de60921a9",
+          "sha256": "fe2f7c03eb99b90c0e85606e00b1e38355dd8b808fb89218fb0ff572aad8a3ab",
+          "sha1": "3352e36c02e77101f95184524a13ed7b8af74294",
+          "md5": "4195ec0495eaf042b6ab2c31d9af50c4"
+        }
+      ]
+    }
+  ]
+}
