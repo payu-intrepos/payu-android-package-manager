@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<metadata modelVersion="1.1.0">
+  <groupId>in.payu</groupId>
+  <artifactId>threeds-ui-sdk</artifactId>
+  <version>3.1.2.1-SNAPSHOT</version>
+  <versioning>
+    <snapshot>
+      <timestamp>20261215.140852</timestamp>
+      <buildNumber>1</buildNumber>
+    </snapshot>
+    <lastUpdated>20261215140852</lastUpdated>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>aar</extension>
+        <value>3.1.2.1-20261215.140852-1</value>
+        <updated>20261215140852</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>3.1.2.1-20261215.140852-1</value>
+        <updated>20261215140852</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>3.1.2.1-20261215.140852-1</value>
+        <updated>20261215140852</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+</metadata>
