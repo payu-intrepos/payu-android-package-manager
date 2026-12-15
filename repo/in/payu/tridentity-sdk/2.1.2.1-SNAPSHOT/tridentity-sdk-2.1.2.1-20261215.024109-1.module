@@ -1,0 +1,160 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "tridentity-sdk",
+    "version": "2.1.2.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "payuReleaseVariantPayuReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "tridentity-headless",
+          "version": {
+            "requires": "2.1.2.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "url": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "size": 374807,
+          "sha512": "a68a2218bf28f532a6099b0f784b75dc5cae7a4c3755b6bd15b43d0999643f2d6ea11c0734fcfd5785db383b9ba4092d7f928bba36037396339fbbe1da7a5265",
+          "sha256": "7104da2c9ee240668a87a47fd19e492039342ff48293c9fc6f77613616c56310",
+          "sha1": "e8434d91dc8bbb2d1e2e9a16c84f0312e4aea74d",
+          "md5": "b50a55fefe6d76f8c141764b10d70d26"
+        }
+      ]
+    },
+    {
+      "name": "payuReleaseVariantPayuReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "1.1.15"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "1.1.3"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "androidx.biometric",
+          "module": "biometric",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "tridentity-headless",
+          "version": {
+            "requires": "2.1.2.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "url": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "size": 374807,
+          "sha512": "a68a2218bf28f532a6099b0f784b75dc5cae7a4c3755b6bd15b43d0999643f2d6ea11c0734fcfd5785db383b9ba4092d7f928bba36037396339fbbe1da7a5265",
+          "sha256": "7104da2c9ee240668a87a47fd19e492039342ff48293c9fc6f77613616c56310",
+          "sha1": "e8434d91dc8bbb2d1e2e9a16c84f0312e4aea74d",
+          "md5": "b50a55fefe6d76f8c141764b10d70d26"
+        }
+      ]
+    }
+  ]
+}
