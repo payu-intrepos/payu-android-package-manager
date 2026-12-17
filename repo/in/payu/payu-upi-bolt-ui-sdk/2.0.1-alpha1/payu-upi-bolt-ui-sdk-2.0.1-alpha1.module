@@ -1,0 +1,159 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-upi-bolt-ui-sdk",
+    "version": "2.0.1-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "payu-upi-bolt-sdk",
+          "version": {
+            "requires": "2.0.1-alpha1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-upi-bolt-ui-sdk-2.0.1-alpha1.aar",
+          "url": "payu-upi-bolt-ui-sdk-2.0.1-alpha1.aar",
+          "size": 774085,
+          "sha512": "48b26ca0314eebc25a4bab660a44387ab7aa2a66510d2ad8a6fccf6db0002d976576fa5aeb6cfa51afad32d9ca20a19ce9132cd8630e9943bf9d9455baeba945",
+          "sha256": "dc6cc06ebc7150b10537fa8a43c1e4d4c354af7e6e9182d371c9583b79b19073",
+          "sha1": "0634d9ecea45203d070b552a5cf7d905fde8bcc2",
+          "md5": "e37ed58312e2096b016fcb97723f9022"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-parcelize-runtime",
+          "version": {
+            "requires": "1.8.22"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "androidx.biometric",
+          "module": "biometric",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-upi-bolt-sdk",
+          "version": {
+            "requires": "2.0.1-alpha1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.22"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-upi-bolt-ui-sdk-2.0.1-alpha1.aar",
+          "url": "payu-upi-bolt-ui-sdk-2.0.1-alpha1.aar",
+          "size": 774085,
+          "sha512": "48b26ca0314eebc25a4bab660a44387ab7aa2a66510d2ad8a6fccf6db0002d976576fa5aeb6cfa51afad32d9ca20a19ce9132cd8630e9943bf9d9455baeba945",
+          "sha256": "dc6cc06ebc7150b10537fa8a43c1e4d4c354af7e6e9182d371c9583b79b19073",
+          "sha1": "0634d9ecea45203d070b552a5cf7d905fde8bcc2",
+          "md5": "e37ed58312e2096b016fcb97723f9022"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "payu-upi-bolt-ui-sdk-2.0.1-alpha1-sources.jar",
+          "url": "payu-upi-bolt-ui-sdk-2.0.1-alpha1-sources.jar",
+          "size": 385507,
+          "sha512": "5acaa212bb3d7ace581ed79d1f41729ca8cad9f35b36d4d9b01bb02c9e982f43e673ba21b502230b571a409b5a0649a01bdc55a218f2d16268bad876cca30e56",
+          "sha256": "843b7fd28d86222b71f56f94d697f8c0a92fbcaa6bc6f4964870ceb8c028467c",
+          "sha1": "4cc4c4961ce32ba67412311a9b155528ad410fdf",
+          "md5": "3dcea2949dc5be88345d1c155c818dcf"
+        }
+      ]
+    }
+  ]
+}
