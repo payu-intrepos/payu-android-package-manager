@@ -26,11 +26,11 @@
         {
           "name": "payu-core-networking-1.4.12.aar",
           "url": "payu-core-networking-1.4.12.aar",
-          "size": 200954,
-          "sha512": "25a24e61aee69538cb82a8d645067c8efeacd9a1c2d8beb5d0e1acfee839c090787c10b952861e72f53881ed6e4649deefb393bee8002ea5877440bb0d4af0bb",
-          "sha256": "d29b89b7d179e895839ed881b6ae28253c34f09c2c448e0eb28e6a7e1aa8f7a7",
-          "sha1": "9cbc1ac1dbccd743cdd1d049bc56c46c4bdc6def",
-          "md5": "8dfa188066383fbcc2fbe457eec09247"
+          "size": 189171,
+          "sha512": "fe9d599e19397635a579d6a615f3e199cff088f8edf9bcaf6180942b61db1307ab1b9062173b6973393fb4e06f1bdfb417f4038b6e7285c3413dce8cf4c5974a",
+          "sha256": "6c92bcd62f6cea08751cc2ea95e64cdaaf50ce7aa1e619ad931b10cbb0508059",
+          "sha1": "262906338f6a06566acd1868b0d5403f8b284dbf",
+          "md5": "4c56e4952887bb4bf817ccc2db17b2da"
         }
       ]
     },
@@ -69,11 +69,11 @@
         {
           "name": "payu-core-networking-1.4.12.aar",
           "url": "payu-core-networking-1.4.12.aar",
-          "size": 200954,
-          "sha512": "25a24e61aee69538cb82a8d645067c8efeacd9a1c2d8beb5d0e1acfee839c090787c10b952861e72f53881ed6e4649deefb393bee8002ea5877440bb0d4af0bb",
-          "sha256": "d29b89b7d179e895839ed881b6ae28253c34f09c2c448e0eb28e6a7e1aa8f7a7",
-          "sha1": "9cbc1ac1dbccd743cdd1d049bc56c46c4bdc6def",
-          "md5": "8dfa188066383fbcc2fbe457eec09247"
+          "size": 189171,
+          "sha512": "fe9d599e19397635a579d6a615f3e199cff088f8edf9bcaf6180942b61db1307ab1b9062173b6973393fb4e06f1bdfb417f4038b6e7285c3413dce8cf4c5974a",
+          "sha256": "6c92bcd62f6cea08751cc2ea95e64cdaaf50ce7aa1e619ad931b10cbb0508059",
+          "sha1": "262906338f6a06566acd1868b0d5403f8b284dbf",
+          "md5": "4c56e4952887bb4bf817ccc2db17b2da"
         }
       ]
     },
@@ -109,11 +109,11 @@
         {
           "name": "payu-core-networking-1.4.12-javadoc.jar",
           "url": "payu-core-networking-1.4.12-javadoc.jar",
-          "size": 563806,
-          "sha512": "5ace905dedce09f6672526948dee6d02c184ad2e44d2f4d557765d41e00df649e51cbec1dc9dabaead1a0b237585f8fbf8f5eea73b631ae2b688fdf502f6b43c",
-          "sha256": "5a9042d409474fcb7fd619629b9855c3debe0906e7b529a31cd01699c6de579c",
-          "sha1": "17524d51fb49476cad4c35b791b342e56c7155dd",
-          "md5": "fbec574a3030625619a4235c286f18bf"
+          "size": 563812,
+          "sha512": "a80d84051dc61a7a9a1d776500566ed381bdedd66a3bec1a0eb6f9b96a82ab4ec529455447f984ad419a07357d5ce424df29dddfa467a7985be6d7417940bde9",
+          "sha256": "17c6ecde94142093c20818e675147a43819a2156af77c1cd153e0d78f9cfd160",
+          "sha1": "6aaadf27b88d43166b99c904289308a9bc775f33",
+          "md5": "481b30ae2ac25216c72acc747baa4a5f"
         }
       ]
     }

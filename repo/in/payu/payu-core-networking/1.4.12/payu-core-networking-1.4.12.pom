@@ -11,7 +11,7 @@
   <artifactId>payu-core-networking</artifactId>
   <version>1.4.12</version>
   <packaging>aar</packaging>
-  <name>com.payu.socketverification</name>
+  <name>payu-core-networking</name>
   <description>Core Networking library for Socket and Async requests.</description>
   <url>https://github.com/payu-intrepos/payu-core-networking</url>
   <licenses>
@@ -19,17 +19,8 @@
       <name>The MIT License</name>
       <url>https://opensource.org/licenses/MIT</url>
     </license>
-    <license>
-      <name>The MIT License</name>
-      <url>https://opensource.org/licenses/MIT</url>
-    </license>
   </licenses>
   <developers>
-    <developer>
-      <id>payu</id>
-      <name>PayU payments</name>
-      <url>https://github.com/payu-intrepos/payu-core-networking</url>
-    </developer>
     <developer>
       <id>payu</id>
       <name>PayU payments</name>
