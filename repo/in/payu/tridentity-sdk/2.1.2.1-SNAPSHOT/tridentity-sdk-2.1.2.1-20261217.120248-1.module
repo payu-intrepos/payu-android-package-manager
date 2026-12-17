@@ -1,0 +1,153 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "tridentity-sdk",
+    "version": "2.1.2.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.6"
+    }
+  },
+  "variants": [
+    {
+      "name": "payuReleaseVariantPayuReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "tridentity-headless",
+          "version": {
+            "requires": "2.1.2.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "url": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "size": 372087,
+          "sha512": "01df37ec8a0066b60a8a38d35bec3bb9eccde976786f5f2b430112603244e7fc8458a67553d3561bffd26d5e7564592ed32ddf58b69b48f37b6d3cf4f34ebb6e",
+          "sha256": "43acc88b8d76575eb8e070fd1a29def1de48aadaf5ba76252173f9034f973db4",
+          "sha1": "017e48027db7ef63b3f6a91c7f30b2023b120846",
+          "md5": "5b056bb8a8dd0079582d4eba4d5d69eb"
+        }
+      ]
+    },
+    {
+      "name": "payuReleaseVariantPayuReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "1.1.15"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.6.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.constraintlayout",
+          "module": "constraintlayout",
+          "version": {
+            "requires": "1.1.3"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "androidx.biometric",
+          "module": "biometric",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "tridentity-headless",
+          "version": {
+            "requires": "2.1.2.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "androidx.databinding",
+          "module": "viewbinding",
+          "version": {
+            "requires": "8.2.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk8",
+          "version": {
+            "requires": "1.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "url": "tridentity-sdk-2.1.2.1-SNAPSHOT.aar",
+          "size": 372087,
+          "sha512": "01df37ec8a0066b60a8a38d35bec3bb9eccde976786f5f2b430112603244e7fc8458a67553d3561bffd26d5e7564592ed32ddf58b69b48f37b6d3cf4f34ebb6e",
+          "sha256": "43acc88b8d76575eb8e070fd1a29def1de48aadaf5ba76252173f9034f973db4",
+          "sha1": "017e48027db7ef63b3f6a91c7f30b2023b120846",
+          "md5": "5b056bb8a8dd0079582d4eba4d5d69eb"
+        }
+      ]
+    }
+  ]
+}
