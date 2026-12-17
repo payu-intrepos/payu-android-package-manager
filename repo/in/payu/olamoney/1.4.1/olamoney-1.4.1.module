@@ -35,11 +35,11 @@
         {
           "name": "olamoney-1.4.1.aar",
           "url": "olamoney-1.4.1.aar",
-          "size": 23255,
-          "sha512": "2b8e5ced858e940681c4e637b085e34388a80dfd5ef6ef83b29337640b633979dee6998d2d6efa6d5bc2781ebc36e8f88e77b7289dc527ee101c9b20ed58a7e0",
-          "sha256": "65e8246a8380678259ed338c8b63abdd9d2ecbbebcf92544f6bacc62f5710164",
-          "sha1": "7d5dbbb35a84c5637cba5c9bbba7f9bbede857c9",
-          "md5": "025267ab6102c6e74be30a86ac9fc460"
+          "size": 10809,
+          "sha512": "d929142cd5ed4c98650222a2904dd42de9ae350c5d2fa077f0081fe1013d543bad6107b329a5abbb65f4a0351a8930dd574f15c434b36d2e9fc246bb3adc611d",
+          "sha256": "f4fea63b9451cfad76d68bb8b91c0859a114d8fd6a9e954b7bb61ac796c4ca41",
+          "sha1": "0abec2ab64984e747e8ab073fa85dd618e072ec1",
+          "md5": "28f7b03c91ea6c54953e61f7176f71ab"
         }
       ]
     },
@@ -78,11 +78,11 @@
         {
           "name": "olamoney-1.4.1.aar",
           "url": "olamoney-1.4.1.aar",
-          "size": 23255,
-          "sha512": "2b8e5ced858e940681c4e637b085e34388a80dfd5ef6ef83b29337640b633979dee6998d2d6efa6d5bc2781ebc36e8f88e77b7289dc527ee101c9b20ed58a7e0",
-          "sha256": "65e8246a8380678259ed338c8b63abdd9d2ecbbebcf92544f6bacc62f5710164",
-          "sha1": "7d5dbbb35a84c5637cba5c9bbba7f9bbede857c9",
-          "md5": "025267ab6102c6e74be30a86ac9fc460"
+          "size": 10809,
+          "sha512": "d929142cd5ed4c98650222a2904dd42de9ae350c5d2fa077f0081fe1013d543bad6107b329a5abbb65f4a0351a8930dd574f15c434b36d2e9fc246bb3adc611d",
+          "sha256": "f4fea63b9451cfad76d68bb8b91c0859a114d8fd6a9e954b7bb61ac796c4ca41",
+          "sha1": "0abec2ab64984e747e8ab073fa85dd618e072ec1",
+          "md5": "28f7b03c91ea6c54953e61f7176f71ab"
         }
       ]
     },

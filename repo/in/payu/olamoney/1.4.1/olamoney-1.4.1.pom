@@ -11,7 +11,7 @@
   <artifactId>olamoney</artifactId>
   <version>1.4.1</version>
   <packaging>aar</packaging>
-  <name>com.payu.olamoney</name>
+  <name>olamoney</name>
   <description>OlaMoney sdk for PayU Biz.</description>
   <url>https://github.com/payu-intrepos/payu-olamoney-android</url>
   <licenses>
@@ -19,17 +19,8 @@
       <name>The MIT License</name>
       <url>https://opensource.org/licenses/MIT</url>
     </license>
-    <license>
-      <name>The MIT License</name>
-      <url>https://opensource.org/licenses/MIT</url>
-    </license>
   </licenses>
   <developers>
-    <developer>
-      <id>payu</id>
-      <name>PayU payments</name>
-      <url>https://github.com/payu-intrepos/payu-olamoney-android</url>
-    </developer>
     <developer>
       <id>payu</id>
       <name>PayU payments</name>
