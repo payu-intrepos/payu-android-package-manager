@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-custom-browser",
+    "version": "7.17.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "payu-custom-browser-7.17.1.aar",
+          "url": "payu-custom-browser-7.17.1.aar",
+          "size": 389771,
+          "sha512": "90c7c174fc291bc4f19bc33a7ad215231dea299a3fec5de23b7c0544f4f3613240f1a2c9ef3157ffc3446a9da6b8ef59ec7fddfe792a5c93461af6f16cac645d",
+          "sha256": "9e4e7af635d7dd5530b65114c3887b16b89c65f7a8d69d191104a1e1bff60492",
+          "sha1": "4cd4cad1c9b67978c985efe811a446e6c6259bd0",
+          "md5": "bf739578d907bb643e57a85fb38de735"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.localbroadcastmanager",
+          "module": "localbroadcastmanager",
+          "version": {
+            "requires": "1.0.0"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "androidx.coordinatorlayout",
+          "module": "coordinatorlayout",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-auth-api-phone",
+          "version": {
+            "requires": "17.5.1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "common-ui-sdk",
+          "version": {
+            "requires": "1.2.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "native-otp-reader",
+          "version": {
+            "requires": "1.4.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-custom-browser-7.17.1.aar",
+          "url": "payu-custom-browser-7.17.1.aar",
+          "size": 389771,
+          "sha512": "90c7c174fc291bc4f19bc33a7ad215231dea299a3fec5de23b7c0544f4f3613240f1a2c9ef3157ffc3446a9da6b8ef59ec7fddfe792a5c93461af6f16cac645d",
+          "sha256": "9e4e7af635d7dd5530b65114c3887b16b89c65f7a8d69d191104a1e1bff60492",
+          "sha1": "4cd4cad1c9b67978c985efe811a446e6c6259bd0",
+          "md5": "bf739578d907bb643e57a85fb38de735"
+        }
+      ]
+    }
+  ]
+}
