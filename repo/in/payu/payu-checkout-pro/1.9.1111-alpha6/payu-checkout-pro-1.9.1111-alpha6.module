@@ -1,0 +1,166 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-checkout-pro",
+    "version": "1.9.1111-alpha6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "payu-custom-browser",
+          "version": {
+            "requires": "1.9.1111-alpha3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-checkout-pro-ui",
+          "version": {
+            "requires": "1.24.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-checkout-pro-1.9.1111-alpha6.aar",
+          "url": "payu-checkout-pro-1.9.1111-alpha6.aar",
+          "size": 360674,
+          "sha512": "bb97c7895f5766e84705208ae1c24ecc7b42ce43388df95d4f11b00dd4322f0fc42aa9dfa23b8d6282091f4e97a25b299710e9aaaa4f18a6a4ab30b2bc559c91",
+          "sha256": "3c909fa40df0c910c98f65846a16ede96094462723f2a270b91e19a93d5030e4",
+          "sha1": "38a7ea7746de6baf923dc1f265a4adba5c9650b7",
+          "md5": "7862d6a21f7d4f4f6c76efaeb4833f2f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "payu-custom-browser",
+          "version": {
+            "requires": "1.9.1111-alpha3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-checkout-pro-ui",
+          "version": {
+            "requires": "1.24.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib-jdk7",
+          "version": {
+            "requires": "1.6.20"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.5.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-base",
+          "version": {
+            "requires": "18.5.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-gpay",
+          "version": {
+            "requires": "1.9.1111-alpha1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-sdk",
+          "version": {
+            "requires": "1.9.1111-alpha5"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "native-otp-assist",
+          "version": {
+            "requires": "1.9.1111-alpha1"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "upisdk",
+          "version": {
+            "requires": "1.9.1111-alpha8"
+          },
+          "excludes": [
+            {
+              "group": "in.payu",
+              "module": "paymentparamhelper"
+            }
+          ]
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-asset-library-android",
+          "version": {
+            "requires": "1.8.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-checkout-pro-1.9.1111-alpha6.aar",
+          "url": "payu-checkout-pro-1.9.1111-alpha6.aar",
+          "size": 360674,
+          "sha512": "bb97c7895f5766e84705208ae1c24ecc7b42ce43388df95d4f11b00dd4322f0fc42aa9dfa23b8d6282091f4e97a25b299710e9aaaa4f18a6a4ab30b2bc559c91",
+          "sha256": "3c909fa40df0c910c98f65846a16ede96094462723f2a270b91e19a93d5030e4",
+          "sha1": "38a7ea7746de6baf923dc1f265a4adba5c9650b7",
+          "md5": "7862d6a21f7d4f4f6c76efaeb4833f2f"
+        }
+      ]
+    }
+  ]
+}
