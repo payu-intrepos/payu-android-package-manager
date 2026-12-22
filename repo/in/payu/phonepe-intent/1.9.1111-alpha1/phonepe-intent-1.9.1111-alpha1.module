@@ -1,0 +1,95 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "phonepe-intent",
+    "version": "1.9.1111-alpha1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "phonepe-intent-1.9.1111-alpha1.aar",
+          "url": "phonepe-intent-1.9.1111-alpha1.aar",
+          "size": 52955,
+          "sha512": "f8438d09159c509555a16fb3670884551bac62d22844dfd83994cbcf080bd80b9415c31bde6d14b1680c730323d7fe10d46b6405892f7c089589717e8cfc6083",
+          "sha256": "779208079ac797487ce2e7c888cf22ec5cf5a781e4574c11e2161052c6efdca7",
+          "sha1": "afa07fed484b20f503e8336ed9820199e51cd3c2",
+          "md5": "4ca78abb7081599c8bf80aa5378a1962"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "phonepe.intentsdk.android.release",
+          "module": "IntentSDK",
+          "version": {
+            "requires": "1.8.4"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-core-networking",
+          "version": {
+            "requires": "[1.4.12,1.5.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "phonepe-intent-1.9.1111-alpha1.aar",
+          "url": "phonepe-intent-1.9.1111-alpha1.aar",
+          "size": 52955,
+          "sha512": "f8438d09159c509555a16fb3670884551bac62d22844dfd83994cbcf080bd80b9415c31bde6d14b1680c730323d7fe10d46b6405892f7c089589717e8cfc6083",
+          "sha256": "779208079ac797487ce2e7c888cf22ec5cf5a781e4574c11e2161052c6efdca7",
+          "sha1": "afa07fed484b20f503e8336ed9820199e51cd3c2",
+          "md5": "4ca78abb7081599c8bf80aa5378a1962"
+        }
+      ]
+    }
+  ]
+}
