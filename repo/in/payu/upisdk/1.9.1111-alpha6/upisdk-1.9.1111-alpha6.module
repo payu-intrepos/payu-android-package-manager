@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "upisdk",
+    "version": "1.9.1111-alpha6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.111-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "upisdk-1.9.1111-alpha6.aar",
+          "url": "upisdk-1.9.1111-alpha6.aar",
+          "size": 170047,
+          "sha512": "727c9d9287e16c209bb6e851c2b0e6ef79c0f07d3edd4579f67a7440871154cfcd6634b3f61d8808894ce4ea5f67d7e7934973cbfdfcbfd097d7d94f3332829a",
+          "sha256": "86034fc3093381f81aa0ed6c9b4cec37f933338e5c7451456697c3fda3bd6f94",
+          "sha1": "d17667e4622720f93b67ded8bad1b6b1cf596f70",
+          "md5": "90bffc4227b7e678ce4ced58e8023256"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.3.0"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains",
+          "module": "annotations",
+          "version": {
+            "requires": "16.0.2"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-core-networking",
+          "version": {
+            "requires": "[1.4.12,1.5.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.111-alpha5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "upisdk-1.9.1111-alpha6.aar",
+          "url": "upisdk-1.9.1111-alpha6.aar",
+          "size": 170047,
+          "sha512": "727c9d9287e16c209bb6e851c2b0e6ef79c0f07d3edd4579f67a7440871154cfcd6634b3f61d8808894ce4ea5f67d7e7934973cbfdfcbfd097d7d94f3332829a",
+          "sha256": "86034fc3093381f81aa0ed6c9b4cec37f933338e5c7451456697c3fda3bd6f94",
+          "sha1": "d17667e4622720f93b67ded8bad1b6b1cf596f70",
+          "md5": "90bffc4227b7e678ce4ced58e8023256"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "upisdk-1.9.1111-alpha6-sources.jar",
+          "url": "upisdk-1.9.1111-alpha6-sources.jar",
+          "size": 92139,
+          "sha512": "df8d2d59a542579689409cf51a9a044a455ab23f46e0a9394918b146f25bf3e76b0d4ad247ab4ecb878d61f6c84cfd33e00ce9d491a43713d404de1669652b83",
+          "sha256": "4b7d2bc5d316bedab04b55054be4732b365a3dfb520fc0066f71d76e266c4c9e",
+          "sha1": "37a66b2dd4eaaa2c096bf9b2e1b828a14aef0cdd",
+          "md5": "9d94624d5c3782225e48a9b6fd685833"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "upisdk-1.9.1111-alpha6-javadoc.jar",
+          "url": "upisdk-1.9.1111-alpha6-javadoc.jar",
+          "size": 577129,
+          "sha512": "df259cdd5b9f45bc9e6bb6ec9598fd5a84932d70510032810c660f5c6adb2bb1ed996596280a80ee7fdde4a4b0813841cfefc6f490872945142148e684e0c98e",
+          "sha256": "9b287b309389afca8ab989343087ad37c5950b1a6963b3fe46cafad5edd20854",
+          "sha1": "9015f3a90e10acd343c852252819836dd26d8137",
+          "md5": "c4b0261fea556e195078589946e10448"
+        }
+      ]
+    }
+  ]
+}
