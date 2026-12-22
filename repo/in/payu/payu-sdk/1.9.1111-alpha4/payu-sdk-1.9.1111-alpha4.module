@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-sdk",
+    "version": "1.9.1111-alpha4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.111-alpha4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-sdk-1.9.1111-alpha4.aar",
+          "url": "payu-sdk-1.9.1111-alpha4.aar",
+          "size": 430710,
+          "sha512": "b79448aeb53de24239028499ffc45c81e5c1209882f0707c0a3d8259bc26597423ac3bcd012858a708098517928067046721208d8288ade6205b07b78d4a9e77",
+          "sha256": "caf8fe7587de22d7ee669c7e313855aa121b271b6ce22288738f041d3f49c864",
+          "sha1": "ae8466252979c23ae5a4997a63d5da9427d282ce",
+          "md5": "f3777e4e1f0b868b4f791ba4b744b796"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.111-alpha4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-sdk-1.9.1111-alpha4.aar",
+          "url": "payu-sdk-1.9.1111-alpha4.aar",
+          "size": 430710,
+          "sha512": "b79448aeb53de24239028499ffc45c81e5c1209882f0707c0a3d8259bc26597423ac3bcd012858a708098517928067046721208d8288ade6205b07b78d4a9e77",
+          "sha256": "caf8fe7587de22d7ee669c7e313855aa121b271b6ce22288738f041d3f49c864",
+          "sha1": "ae8466252979c23ae5a4997a63d5da9427d282ce",
+          "md5": "f3777e4e1f0b868b4f791ba4b744b796"
+        }
+      ]
+    }
+  ]
+}
