@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "olamoney",
+    "version": "1.9.1111-alpha4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.111-alpha4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "olamoney-1.9.1111-alpha4.aar",
+          "url": "olamoney-1.9.1111-alpha4.aar",
+          "size": 23264,
+          "sha512": "53d2bb0a86e17bc639ad1d35fefa95a0e765f9fd338b8ffd1599ce052014d6ab3e72fda1e1c1a891ab8824ffeb8523abeaf401eb9bfa8b5052a0beddf2de8e92",
+          "sha256": "7e706d26793ec7ef5b7a232beefe57bd74102376f08cb8378fce1b1fefa3e58f",
+          "sha1": "c931adcfe7f2f23f422a00b53aa86c6b83ae9b1b",
+          "md5": "3f4f231a98b4de092d234003bf6544cd"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "payuanalytics",
+          "version": {
+            "requires": "1.6.3"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-core-networking",
+          "version": {
+            "requires": "[1.4.12,1.5.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.12.111-alpha4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "olamoney-1.9.1111-alpha4.aar",
+          "url": "olamoney-1.9.1111-alpha4.aar",
+          "size": 23264,
+          "sha512": "53d2bb0a86e17bc639ad1d35fefa95a0e765f9fd338b8ffd1599ce052014d6ab3e72fda1e1c1a891ab8824ffeb8523abeaf401eb9bfa8b5052a0beddf2de8e92",
+          "sha256": "7e706d26793ec7ef5b7a232beefe57bd74102376f08cb8378fce1b1fefa3e58f",
+          "sha1": "c931adcfe7f2f23f422a00b53aa86c6b83ae9b1b",
+          "md5": "3f4f231a98b4de092d234003bf6544cd"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "olamoney-1.9.1111-alpha4-sources.jar",
+          "url": "olamoney-1.9.1111-alpha4-sources.jar",
+          "size": 8042,
+          "sha512": "40d22e299801fc8bf4f2a7dc086728eb5f4fed0fe0d2a11a89bfc628ea4f0a630c183083a4fca6d0a0d590493a262446b4d2e7d12f663d8fdc34609e17701fc9",
+          "sha256": "3808b3ae955bc2ec3a2b226e2da51bcc4b010efb765d96652de26918742f7b61",
+          "sha1": "19a169ef17e718bda710f7567f1808bd539fc738",
+          "md5": "330732894544b855102a989f00740fcb"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "olamoney-1.9.1111-alpha4-javadoc.jar",
+          "url": "olamoney-1.9.1111-alpha4-javadoc.jar",
+          "size": 303999,
+          "sha512": "7575b5d40575fcb564ff18facca3c6159252073bdade382d1390fb381342ce1abcbff11519c974fc0c9f6e779ee5f1b8fa675efcba322094182837ba64661597",
+          "sha256": "ccf5c85aa8f152a05005294c176afea53829091c0e00b10d69db5ec780659c44",
+          "sha1": "e661a774a15d381db9904e424820ebee5e76be9b",
+          "md5": "53119ae5c27aa5e763bf8f9e6d9cf5b5"
+        }
+      ]
+    }
+  ]
+}
