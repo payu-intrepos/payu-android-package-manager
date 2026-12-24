@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "paymentparamhelper",
+    "version": "2.13.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "paymentparamhelper-2.13.0.aar",
+          "url": "paymentparamhelper-2.13.0.aar",
+          "size": 88711,
+          "sha512": "3be64a743214e39db8a790ddd40eec4a1237dec9ff78cc33d0826c5a916af1d47f630b2d83f51c86f4636657e50c4211b07045ab48c7f08a5cb25c67d73bcd84",
+          "sha256": "dbff224daa9997f3f19a80ceeb820761658ff5876ee21edfa16590fba0018994",
+          "sha1": "34e4e14d26cc983c8d1be6ae84f5abb9096ad046",
+          "md5": "591edbe85fbd4b1912dccf736a3f4ff0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "paymentparamhelper-2.13.0.aar",
+          "url": "paymentparamhelper-2.13.0.aar",
+          "size": 88711,
+          "sha512": "3be64a743214e39db8a790ddd40eec4a1237dec9ff78cc33d0826c5a916af1d47f630b2d83f51c86f4636657e50c4211b07045ab48c7f08a5cb25c67d73bcd84",
+          "sha256": "dbff224daa9997f3f19a80ceeb820761658ff5876ee21edfa16590fba0018994",
+          "sha1": "34e4e14d26cc983c8d1be6ae84f5abb9096ad046",
+          "md5": "591edbe85fbd4b1912dccf736a3f4ff0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "paymentparamhelper-2.13.0-sources.jar",
+          "url": "paymentparamhelper-2.13.0-sources.jar",
+          "size": 57897,
+          "sha512": "b7b07c5c2664079cbf061ccf738bf2d8726be573517685de886524f40f99eed6adfc5852b212ed82faf22f19621bb4f438aca30117560ee3146fb04e44293f67",
+          "sha256": "031c737307d37238e791340856c0ec788598a036967186236492444320aca0b6",
+          "sha1": "77fdacb4182b89696d0ebf3dbd9d1ceea9595282",
+          "md5": "e8d05a50d6669186c285463eb65ba8ac"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "paymentparamhelper-2.13.0-javadoc.jar",
+          "url": "paymentparamhelper-2.13.0-javadoc.jar",
+          "size": 460291,
+          "sha512": "8e991bd717e883d2ccbaa1021a547d5f892342fe595f80cc00a1b1ec4f794ccc97190ed12d6d392d94b1db4a48abfa2056148bb2ad3807212da2c25143e791b7",
+          "sha256": "761296852fbe5280f371b8ca870e6b27f665e3afe1a033ee7fa7e03b6141c052",
+          "sha1": "38cb37b694a926ca78a5eb20527c1f04fa10632b",
+          "md5": "0a9f41ebc3bb840a9b19ed89569c357b"
+        }
+      ]
+    }
+  ]
+}
