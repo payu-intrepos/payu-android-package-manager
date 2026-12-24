@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "in.payu",
+    "module": "payu-sdk",
+    "version": "7.14.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.13.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-sdk-7.14.0.aar",
+          "url": "payu-sdk-7.14.0.aar",
+          "size": 430695,
+          "sha512": "b192e50efecfd26d550ed64f7548c4ec5266a8e388734f0c4dc8b6d139bc436fe02bd2230fee9370455b68c3471bf0bf485de3e466672b32066875f0c30c1388",
+          "sha256": "b94c83539c95cfbb98533186665d42b71a8b6a953fe07f2dd1e4cf7c57e6dcbe",
+          "sha1": "91ad108aa016ff535e7bf98ffef53fd9f08f0edc",
+          "md5": "09804b1900614b4f9bbc7d40077de63e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "payu-crash-logger",
+          "version": {
+            "requires": "[1.1.1,1.2.0)"
+          }
+        },
+        {
+          "group": "in.payu",
+          "module": "paymentparamhelper",
+          "version": {
+            "requires": "2.13.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "payu-sdk-7.14.0.aar",
+          "url": "payu-sdk-7.14.0.aar",
+          "size": 430695,
+          "sha512": "b192e50efecfd26d550ed64f7548c4ec5266a8e388734f0c4dc8b6d139bc436fe02bd2230fee9370455b68c3471bf0bf485de3e466672b32066875f0c30c1388",
+          "sha256": "b94c83539c95cfbb98533186665d42b71a8b6a953fe07f2dd1e4cf7c57e6dcbe",
+          "sha1": "91ad108aa016ff535e7bf98ffef53fd9f08f0edc",
+          "md5": "09804b1900614b4f9bbc7d40077de63e"
+        }
+      ]
+    }
+  ]
+}
