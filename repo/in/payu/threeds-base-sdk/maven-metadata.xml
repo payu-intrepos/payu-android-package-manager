@@ -3,7 +3,7 @@
   <groupId>in.payu</groupId>
   <artifactId>threeds-base-sdk</artifactId>
   <versioning>
-    <latest>3.1.2.1-SNAPSHOT</latest>
+    <latest>3.1.2.2-SNAPSHOT</latest>
     <release>3.1.2</release>
     <versions>
       <version>0.0.3</version>
@@ -16,7 +16,8 @@
       <version>3.1.1-alpha2</version>
       <version>3.1.2</version>
       <version>3.1.2.1-SNAPSHOT</version>
+      <version>3.1.2.2-SNAPSHOT</version>
     </versions>
-    <lastUpdated>20261230095253</lastUpdated>
+    <lastUpdated>20261230132329</lastUpdated>
   </versioning>
 </metadata>
